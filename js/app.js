@@ -277,9 +277,18 @@
         }
       }
     });
-    document.getElementById("btn-logout-confirm").addEventListener("click", function () {
+    document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
       sessionStorage.removeItem(SESSION_KEY);
-      window.location.href = "index.html";
+      // Contador de 3 segundos (3000 ms) após o clique
+      setTimeout(function () {
+        // Listener registrado após os 3 segundos
+        window.addEventListener("MDigital_Form_Displayed", function (event) {
+          console.log("Formulário exibido:", event);
+          // Execute aqui a ação desejada após a exibição do formulário
+          // Exemplo: window.location.href = "index.html";
+        }, { once: true });
+      }, 3000);
+      //window.location.href = "index.html";
     });
   }
 

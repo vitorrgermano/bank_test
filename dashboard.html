@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Your Horizon Digital Bank account overview.">
+  <title>Overview | Horizon Digital Bank</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+  <!-- ========================================================= -->
+  <!-- EXTERNAL SNIPPET PLACEHOLDER: Paste third-party scripts here -->
+  <!-- ========================================================= -->
+</head>
+<body class="dashboard-page" data-page="dashboard">
+  <div class="dashboard-layout" id="dashboard-layout" data-testid="dashboard-layout">
+    <aside class="sidebar" id="sidebar" data-testid="sidebar">
+      <a class="brand sidebar-brand" id="dashboard-brand" data-testid="dashboard-brand" href="dashboard.html" aria-label="Horizon Digital Bank dashboard">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>horizon<span class="brand-sub">DIGITAL BANK</span></span>
+      </a>
+      <div class="sidebar-label">YOUR BANK</div>
+      <nav class="primary-nav" id="primary-navigation" data-testid="primary-navigation" aria-label="Main navigation">
+        <button class="nav-item is-active" id="menu-item-balance" data-testid="nav-balance" type="button" data-view="balance" aria-current="page"><span class="nav-icon" aria-hidden="true">▦</span><span>Balance</span></button>
+        <button class="nav-item" id="menu-item-statement" data-testid="nav-statement" type="button" data-view="statement"><span class="nav-icon" aria-hidden="true">▤</span><span>Statement</span></button>
+        <button class="nav-item" id="menu-item-instant-transfer" data-testid="nav-instant-transfer" type="button" data-view="instant-transfer"><span class="nav-icon" aria-hidden="true">↗</span><span>Instant Transfer</span><span class="nav-badge">FAST</span></button>
+        <button class="nav-item" id="menu-item-transfers" data-testid="nav-transfers" type="button" data-view="transfers"><span class="nav-icon" aria-hidden="true">⇄</span><span>Transfers</span></button>
+        <button class="nav-item" id="menu-item-cards" data-testid="nav-cards" type="button" data-view="cards"><span class="nav-icon" aria-hidden="true">▰</span><span>Cards</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card" id="sidebar-help" data-testid="sidebar-help">
+          <span class="help-spark" aria-hidden="true">✦</span>
+          <strong>We're here for you</strong>
+          <span>Questions? Our team is ready to help.</span>
+          <button id="btn-help-center" data-testid="help-center-button" type="button">Visit help center <span aria-hidden="true">→</span></button>
+        </div>
+        <button class="nav-item nav-logout" id="btn-menu-logout" data-testid="menu-logout-button" type="button"><span class="nav-icon" aria-hidden="true">↪</span><span>Log Out</span></button>
+      </div>
+    </aside>
+
+    <div class="dashboard-main" id="dashboard-main" data-testid="dashboard-main">
+      <header class="topbar" id="dashboard-header" data-testid="dashboard-header">
+        <div class="mobile-heading">
+          <button class="mobile-menu-button" id="btn-mobile-menu" data-testid="mobile-menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+          <a class="brand compact-brand" id="compact-brand" data-testid="compact-brand" href="dashboard.html"><span class="brand-mark" aria-hidden="true">h</span><span>horizon</span></a>
+        </div>
+        <div class="topbar-spacer"></div>
+        <button class="icon-button notification-button" id="btn-notifications" data-testid="notifications-button" type="button" aria-label="Notifications"><span aria-hidden="true">♧</span><i></i></button>
+        <div class="topbar-divider"></div>
+        <div class="profile-chip" id="profile-chip" data-testid="profile-chip">
+          <span class="avatar" id="profile-avatar" data-testid="profile-avatar" aria-hidden="true">A</span>
+          <span class="profile-copy"><span class="profile-name" id="profile-name" data-testid="profile-name">Alex Morgan</span><span class="profile-account">Personal account</span></span>
+          <span class="profile-caret" aria-hidden="true">⌄</span>
+        </div>
+      </header>
+
+      <main class="content-area" id="dashboard-content" data-testid="dashboard-content">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">TUESDAY, OCTOBER 21, 2025</p>
+            <h1 id="page-title" data-testid="page-title">Good morning, <span id="welcome-name" data-testid="welcome-name">Alex</span> <span class="wave" aria-hidden="true">✦</span></h1>
+            <p class="muted">Here's what's happening with your money today.</p>
+          </div>
+          <div class="account-pill" id="account-pill" data-testid="account-pill"><span class="account-pill-dot"></span><span>Account ending in <strong id="account-number" data-testid="account-number">0192</strong></span></div>
+        </div>
+
+        <section class="view-panel" id="view-balance" data-testid="panel-balance" data-panel="balance" aria-labelledby="page-title">
+          <div class="balance-hero card-surface" id="total-balance-card" data-testid="total-balance-card">
+            <div class="balance-copy">
+              <div class="balance-label"><span class="balance-indicator"></span> TOTAL ACCOUNT BALANCE <button class="inline-info" id="btn-balance-info" data-testid="balance-info-button" type="button" aria-label="About total account balance">i</button></div>
+              <div class="balance-amount">$24,680<span>.50</span></div>
+              <div class="balance-change"><span>↗ 2.4%</span> <span>vs. last month</span></div>
+            </div>
+            <div class="balance-art" aria-hidden="true">
+              <svg viewBox="0 0 430 170" role="presentation">
+                <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 128 C28 115 45 131 68 111 S109 96 128 111 S165 121 187 86 S228 106 250 76 S284 92 309 63 S350 75 372 38 S407 52 430 16 V170 H0Z" fill="url(#chartFill)"/>
+                <path d="M0 128 C28 115 45 131 68 111 S109 96 128 111 S165 121 187 86 S228 106 250 76 S284 92 309 63 S350 75 372 38 S407 52 430 16" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"/>
+                <circle cx="372" cy="38" r="5" fill="#fff"/><circle cx="372" cy="38" r="10" fill="#fff" fill-opacity=".2"/>
+              </svg>
+              <span class="chart-date">YOUR BALANCE IS TRENDING UP</span>
+            </div>
+            <button class="hero-more icon-button" id="btn-balance-options" data-testid="balance-options-button" type="button" aria-label="More balance options">···</button>
+          </div>
+
+          <div class="section-heading">
+            <div><h2>Your accounts</h2><p class="muted">A snapshot of your everyday banking.</p></div>
+            <button class="text-button view-all-button" id="btn-view-all-accounts" data-testid="view-all-accounts-button" type="button">View all accounts <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="account-grid" id="account-summary-cards" data-testid="account-summary-cards">
+            <article class="account-card card-surface" id="checking-account-card" data-testid="checking-account-card">
+              <div class="account-card-top"><span class="account-icon checking-icon" aria-hidden="true">↔</span><span class="account-card-menu">•••</span></div>
+              <p class="account-type">EVERYDAY CHECKING</p>
+              <h3>$8,420<span>.50</span></h3>
+              <p class="account-number">Horizon Checking <span>•• 0192</span></p>
+              <div class="account-progress"><span></span></div>
+              <p class="account-foot">Available balance <strong>$8,420.50</strong></p>
+            </article>
+            <article class="account-card card-surface" id="savings-account-card" data-testid="savings-account-card">
+              <div class="account-card-top"><span class="account-icon savings-icon" aria-hidden="true">✧</span><span class="account-card-menu">•••</span></div>
+              <p class="account-type">HIGH-YIELD SAVINGS</p>
+              <h3>$16,260<span>.00</span></h3>
+              <p class="account-number">Horizon Growth <span>•• 6408</span></p>
+              <div class="savings-note"><span aria-hidden="true">↗</span> Earning 4.25% APY</div>
+              <p class="account-foot">Interest earned this year <strong>$42.16</strong></p>
+            </article>
+          </div>
+          <div class="lower-grid">
+            <section class="activity-card card-surface" id="recent-activity-card" data-testid="recent-activity-card">
+              <div class="card-heading"><div><h2>Recent activity</h2><p class="muted">Your latest transactions.</p></div><button class="text-button" id="btn-see-statements" data-testid="see-statements-button" type="button">See statements <span aria-hidden="true">→</span></button></div>
+              <div class="activity-list" id="recent-activity-list" data-testid="recent-activity-list">
+                <div class="activity-row" id="activity-row-coffee" data-testid="activity-row-coffee"><span class="merchant-icon merchant-coffee" aria-hidden="true">☕</span><span class="activity-name"><strong>Juniper Coffee</strong><small>Today, 9:41 AM · Food &amp; drink</small></span><strong class="transaction-amount debit">−$6.80</strong></div>
+                <div class="activity-row" id="activity-row-payroll" data-testid="activity-row-payroll"><span class="merchant-icon merchant-payroll" aria-hidden="true">↗</span><span class="activity-name"><strong>Northstar Payroll</strong><small>Yesterday · Income</small></span><strong class="transaction-amount credit">+$2,450.00</strong></div>
+                <div class="activity-row" id="activity-row-market" data-testid="activity-row-market"><span class="merchant-icon merchant-market" aria-hidden="true">⌂</span><span class="activity-name"><strong>Market &amp; Main</strong><small>Oct 19 · Groceries</small></span><strong class="transaction-amount debit">−$82.37</strong></div>
+              </div>
+            </section>
+            <aside class="insight-card" id="savings-insight-card" data-testid="savings-insight-card">
+              <span class="insight-icon" aria-hidden="true">✦</span><p class="eyebrow">A LITTLE INSIGHT</p>
+              <h2>Small steps add up.</h2><p>You've saved <strong>$340</strong> more this month than last. Keep that momentum going.</p>
+              <button id="btn-insight-details" data-testid="insight-details-button" type="button">Explore your insights <span aria-hidden="true">→</span></button>
+              <span class="insight-decoration" aria-hidden="true">✧</span>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view-panel" id="view-statement" data-testid="panel-statement" data-panel="statement" hidden>
+          <div class="section-heading statement-heading"><div><h2>Account activity</h2><p class="muted">A clear picture of where your money goes.</p></div><button class="button button-outline" id="btn-download-statement" data-testid="download-statement-button" type="button"><span aria-hidden="true">↓</span> Download statement</button></div>
+          <div class="statement-card card-surface" id="statement-table-card" data-testid="statement-table-card">
+            <div class="statement-toolbar"><div class="filter-group" id="statement-filters" data-testid="statement-filters" aria-label="Filter transactions">
+              <button class="filter-button is-selected" id="filter-all" data-testid="statement-filter-all" data-filter="all" type="button" aria-pressed="true">All activity</button>
+              <button class="filter-button" id="filter-income" data-testid="statement-filter-income" data-filter="income" type="button" aria-pressed="false">Income</button>
+              <button class="filter-button" id="filter-spending" data-testid="statement-filter-spending" data-filter="spending" type="button" aria-pressed="false">Spending</button>
+            </div><button class="date-filter" id="btn-date-filter" data-testid="statement-date-filter" type="button">Last 30 days <span aria-hidden="true">⌄</span></button></div>
+            <div class="table-scroll"><table class="transactions-table" id="transactions-table" data-testid="transactions-table">
+              <thead><tr><th scope="col">DESCRIPTION</th><th scope="col">DATE</th><th scope="col">CATEGORY</th><th scope="col" class="amount-column">AMOUNT</th><th scope="col">STATUS</th></tr></thead>
+              <tbody id="transaction-rows" data-testid="transaction-rows">
+                <tr id="transaction-payroll" data-testid="transaction-payroll" data-type="income"><td><span class="table-merchant-icon merchant-payroll">↗</span><span class="table-description"><strong>Northstar Payroll</strong><small>Direct deposit · •• 0192</small></span></td><td>Oct 20, 2025</td><td>Income</td><td class="amount-column credit">+$2,450.00</td><td><span class="status-pill">Completed</span></td></tr>
+                <tr id="transaction-market" data-testid="transaction-market" data-type="spending"><td><span class="table-merchant-icon merchant-market">⌂</span><span class="table-description"><strong>Market &amp; Main</strong><small>Card ending in 4821</small></span></td><td>Oct 19, 2025</td><td>Groceries</td><td class="amount-column debit">−$82.37</td><td><span class="status-pill">Completed</span></td></tr>
+                <tr id="transaction-pine" data-testid="transaction-pine" data-type="spending"><td><span class="table-merchant-icon merchant-home">⌂</span><span class="table-description"><strong>Pine Street Utilities</strong><small>Automatic payment · •• 0192</small></span></td><td>Oct 18, 2025</td><td>Home</td><td class="amount-column debit">−$96.42</td><td><span class="status-pill">Completed</span></td></tr>
+                <tr id="transaction-cafe" data-testid="transaction-cafe" data-type="spending"><td><span class="table-merchant-icon merchant-coffee">☕</span><span class="table-description"><strong>Juniper Coffee</strong><small>Card ending in 4821</small></span></td><td>Oct 18, 2025</td><td>Food &amp; drink</td><td class="amount-column debit">−$6.80</td><td><span class="status-pill">Completed</span></td></tr>
+                <tr id="transaction-transfer" data-testid="transaction-transfer" data-type="income"><td><span class="table-merchant-icon merchant-savings">✧</span><span class="table-description"><strong>Transfer from savings</strong><small>Between Horizon accounts</small></span></td><td>Oct 15, 2025</td><td>Transfer</td><td class="amount-column credit">+$300.00</td><td><span class="status-pill">Completed</span></td></tr>
+                <tr id="transaction-books" data-testid="transaction-books" data-type="spending"><td><span class="table-merchant-icon merchant-books">▤</span><span class="table-description"><strong>Fern &amp; Fable Books</strong><small>Card ending in 4821</small></span></td><td>Oct 14, 2025</td><td>Shopping</td><td class="amount-column debit">−$28.50</td><td><span class="status-pill">Completed</span></td></tr>
+              </tbody>
+            </table></div>
+          </div>
+        </section>
+
+        <section class="view-panel" id="view-instant-transfer" data-testid="panel-instant-transfer" data-panel="instant-transfer" hidden>
+          <div class="section-heading"><div><h2>Instant Transfer</h2><p class="muted">Send money in seconds, any time of day.</p></div><span class="secure-chip"><span>✓</span> Secure &amp; instant</span></div>
+          <div class="transfer-layout">
+            <form class="form-card card-surface" id="form-instant-transfer" data-testid="instant-transfer-form">
+              <div class="form-card-title"><span class="large-form-icon instant-icon" aria-hidden="true">↗</span><div><h3>Send money</h3><p class="muted">Transfers are usually available within moments.</p></div></div>
+              <label class="field-label" for="instant-recipient">Recipient's name</label><input class="form-input" id="instant-recipient" data-testid="instant-recipient-input" name="recipient" type="text" placeholder="e.g. Jamie Lee" required>
+              <label class="field-label" for="instant-account">Recipient's account or email</label><input class="form-input" id="instant-account" data-testid="instant-account-input" name="destination" type="text" placeholder="Account number or email address" required>
+              <div class="form-two-col"><div><label class="field-label" for="instant-amount">Amount</label><div class="amount-input"><span>$</span><input id="instant-amount" data-testid="instant-amount-input" name="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div></div><div><label class="field-label" for="instant-from">From account</label><select class="form-input" id="instant-from" data-testid="instant-source-select" name="source"><option>Checking •• 0192</option><option>Savings •• 6408</option></select></div></div>
+              <label class="field-label" for="instant-note">Add a note <span class="optional">(optional)</span></label><input class="form-input" id="instant-note" data-testid="instant-note-input" name="note" type="text" placeholder="What's it for?">
+              <div class="transfer-review"><span class="review-check" aria-hidden="true">✓</span><span><strong>No transfer fee</strong><small>You'll review the details before sending.</small></span></div>
+              <button class="button button-primary form-submit" id="btn-instant-transfer-submit" data-testid="instant-transfer-submit" type="submit">Review transfer <span aria-hidden="true">→</span></button>
+              <p class="form-feedback" id="instant-transfer-feedback" data-testid="instant-transfer-feedback" role="status" hidden></p>
+            </form>
+            <aside class="transfer-aside card-surface" id="instant-transfer-aside" data-testid="instant-transfer-aside"><div class="aside-illustration" aria-hidden="true"><span>↗</span><i></i><b></b></div><h3>Money in motion</h3><p>Send to anyone in the U.S. with a bank account or email address. It's quick, easy, and always protected.</p><div class="aside-detail"><span>Daily sending limit</span><strong>$5,000</strong></div><div class="aside-detail"><span>Available today</span><strong>$5,000</strong></div></aside>
+          </div>
+        </section>
+
+        <section class="view-panel" id="view-transfers" data-testid="panel-transfers" data-panel="transfers" hidden>
+          <div class="section-heading"><div><h2>Transfers</h2><p class="muted">Plan a transfer between accounts or to a new recipient.</p></div></div>
+          <div class="transfer-layout">
+            <form class="form-card card-surface" id="form-scheduled-transfer" data-testid="scheduled-transfer-form">
+              <div class="form-card-title"><span class="large-form-icon scheduled-icon" aria-hidden="true">⇄</span><div><h3>Schedule a transfer</h3><p class="muted">Choose when and where your money goes.</p></div></div>
+              <label class="field-label" for="transfer-type">Transfer type</label><select class="form-input" id="transfer-type" data-testid="transfer-type-select" name="type"><option>Between my Horizon accounts</option><option>Domestic wire transfer</option></select>
+              <div class="form-two-col"><div><label class="field-label" for="transfer-from">From</label><select class="form-input" id="transfer-from" data-testid="transfer-from-select" name="from"><option>Checking •• 0192</option><option>Savings •• 6408</option></select></div><div><label class="field-label" for="transfer-to">To</label><select class="form-input" id="transfer-to" data-testid="transfer-to-select" name="to"><option>Savings •• 6408</option><option>Checking •• 0192</option></select></div></div>
+              <div class="form-two-col"><div><label class="field-label" for="transfer-amount">Amount</label><div class="amount-input"><span>$</span><input id="transfer-amount" data-testid="transfer-amount-input" name="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div></div><div><label class="field-label" for="transfer-date">Transfer date</label><input class="form-input" id="transfer-date" data-testid="transfer-date-input" name="date" type="date" required></div></div>
+              <label class="field-label" for="transfer-memo">Memo <span class="optional">(optional)</span></label><input class="form-input" id="transfer-memo" data-testid="transfer-memo-input" name="memo" type="text" placeholder="Add a note for your records">
+              <button class="button button-primary form-submit" id="btn-scheduled-transfer-submit" data-testid="scheduled-transfer-submit" type="submit">Schedule transfer <span aria-hidden="true">→</span></button>
+              <p class="form-feedback" id="scheduled-transfer-feedback" data-testid="scheduled-transfer-feedback" role="status" hidden></p>
+            </form>
+            <aside class="transfer-aside schedule-aside card-surface" id="scheduled-transfer-aside" data-testid="scheduled-transfer-aside"><div class="aside-illustration" aria-hidden="true"><span>↔</span><i></i><b></b></div><h3>On your schedule</h3><p>Move money on your terms. You can review or cancel upcoming transfers any time before they process.</p><div class="aside-detail"><span>Processing time</span><strong>1–3 business days</strong></div><div class="aside-detail"><span>Between Horizon accounts</span><strong>Always free</strong></div></aside>
+          </div>
+        </section>
+
+        <section class="view-panel" id="view-cards" data-testid="panel-cards" data-panel="cards" hidden>
+          <div class="section-heading"><div><h2>Your cards</h2><p class="muted">Manage the cards connected to your Horizon accounts.</p></div><button class="button button-outline" id="btn-request-card" data-testid="request-card-button" type="button"><span aria-hidden="true">＋</span> Request a card</button></div>
+          <div class="cards-layout">
+            <article class="bank-card" id="bank-card-physical" data-testid="physical-bank-card" aria-label="Horizon debit card ending in 4821">
+              <div class="bank-card-top"><span class="brand-card"><span class="brand-mark" aria-hidden="true">h</span> horizon</span><span class="contactless" aria-hidden="true">)))</span></div>
+              <div class="card-chip" aria-hidden="true"><span></span></div>
+              <div class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 4821</div>
+              <div class="bank-card-bottom"><div><small>DEBIT CARD</small><strong id="cardholder-name" data-testid="cardholder-name">ALEX MORGAN</strong></div><div class="card-expiry"><small>EXPIRES</small><strong>08/28</strong></div><span class="mastercard-mark" aria-label="Card network">●●</span></div>
+            </article>
+            <article class="card-details card-surface" id="card-details" data-testid="card-details">
+              <div class="card-detail-heading"><span class="account-icon checking-icon" aria-hidden="true">▰</span><div><h3>Horizon Debit</h3><p class="muted">Physical card · Ending in 4821</p></div><span class="active-status" id="card-status" data-testid="card-status"><i></i> Active</span></div>
+              <div class="card-detail-row"><span>Linked account</span><strong>Horizon Checking •• 0192</strong></div>
+              <div class="card-detail-row"><span>Daily purchase limit</span><strong>$3,000.00</strong></div>
+              <div class="card-detail-row"><span>Online purchases</span><strong>Enabled</strong></div>
+              <div class="card-actions"><button class="button button-outline" id="btn-card-details" data-testid="card-details-button" type="button">Card details</button><button class="button button-freeze" id="btn-freeze-card" data-testid="freeze-card-button" type="button" aria-pressed="false"><span aria-hidden="true">⊘</span> Freeze card</button></div>
+              <p class="form-feedback" id="card-feedback" data-testid="card-feedback" role="status" hidden></p>
+            </article>
+          </div>
+          <div class="virtual-card-row card-surface" id="virtual-card-row" data-testid="virtual-card-row"><span class="virtual-icon" aria-hidden="true">▰</span><span><strong>Virtual card</strong><small>Ready for safer online shopping</small></span><span class="virtual-last-four">•• 7360</span><button class="text-button" id="btn-manage-virtual-card" data-testid="manage-virtual-card-button" type="button">Manage <span aria-hidden="true">→</span></button></div>
+        </section>
+      </main>
+      <footer class="dashboard-footer" id="dashboard-footer" data-testid="dashboard-footer"><span>© 2025 Horizon Digital Bank</span><span>Member FDIC <span class="footer-dot">·</span> Equal Housing Lender</span></footer>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="logout-modal" data-testid="logout-confirmation-modal" role="presentation" hidden>
+    <section class="modal-card" id="logout-dialog" data-testid="logout-dialog" role="dialog" aria-modal="true" aria-labelledby="logout-modal-title" aria-describedby="logout-modal-description" tabindex="-1">
+      <button class="modal-close" id="btn-logout-close" data-testid="logout-close-button" type="button" aria-label="Close dialog">×</button>
+      <div class="modal-icon" aria-hidden="true">↪</div>
+      <p class="eyebrow">ENDING YOUR SESSION</p>
+      <h2 id="logout-modal-title">Confirm Log Out</h2>
+      <p id="logout-modal-description">Are you sure you want to log out of your online banking session?</p>
+      <div class="modal-actions"><button class="button button-outline" id="btn-logout-cancel" data-testid="logout-cancel-button" type="button">Cancel</button><button class="button button-danger" id="btn-logout-confirm" data-testid="logout-confirm-button" type="button">Log Out</button></div>
+    </section>
+  </div>
+  <div class="toast-region dashboard-toast" id="toast-region" data-testid="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

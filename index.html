@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Sign in to your Horizon Digital Bank demo account.">
+  <title>Sign in | Horizon Digital Bank</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+  <!-- ========================================================= -->
+  <!-- EXTERNAL SNIPPET PLACEHOLDER: Paste third-party scripts here -->
+  <!-- ========================================================= -->
+</head>
+<body class="login-page" data-page="login">
+  <main class="login-shell" id="login-main" data-testid="login-main">
+    <section class="login-intro" id="login-intro" data-testid="login-intro">
+      <a class="brand brand-light" id="login-brand" data-testid="login-brand" href="index.html" aria-label="Horizon Digital Bank home">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>horizon<span class="brand-sub">DIGITAL BANK</span></span>
+      </a>
+      <div class="intro-copy">
+        <p class="eyebrow">BANKING, IN YOUR OWN ORBIT</p>
+        <h1>A clearer view of your money.</h1>
+        <p>Everyday banking that feels a little more effortless. Secure, simple, and ready when you are.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="orbit-dot"></div>
+        <div class="art-caption"><span class="caption-dot"></span> Your goals, in motion</div>
+      </div>
+      <p class="intro-footnote">Banking made for the way life moves.</p>
+    </section>
+
+    <section class="login-panel" id="login-panel" data-testid="login-panel" aria-labelledby="login-title">
+      <div class="mobile-brand">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>horizon<span class="brand-sub">DIGITAL BANK</span></span>
+      </div>
+      <div class="login-card">
+        <div class="login-heading">
+          <div class="secure-mark" aria-hidden="true"><span>✓</span></div>
+          <p class="eyebrow">WELCOME BACK</p>
+          <h2 id="login-title">Sign in to your account</h2>
+          <p class="muted">Your finances are right where you left them.</p>
+        </div>
+        <form id="form-login" data-testid="login-form" novalidate>
+          <label class="field-label" for="input-username">Username or account ID</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">◎</span>
+            <input id="input-username" data-testid="login-username-input" name="username" type="text" autocomplete="username" placeholder="Enter your username" required>
+          </div>
+          <label class="field-label" for="input-password">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">⌑</span>
+            <input id="input-password" data-testid="login-password-input" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="password-toggle" id="btn-password-visibility" data-testid="login-password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <div class="form-options">
+            <label class="check-label" for="checkbox-remember">
+              <input id="checkbox-remember" data-testid="login-remember-checkbox" name="remember" type="checkbox">
+              <span class="custom-check" aria-hidden="true"></span>
+              <span>Remember me</span>
+            </label>
+            <button class="text-button" id="link-forgot-password" data-testid="login-forgot-password" type="button">Forgot Password?</button>
+          </div>
+          <button class="button button-primary login-submit" id="btn-login-submit" data-testid="login-submit-button" type="submit">
+            <span>Sign In</span><span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="login-hint"><span class="hint-icon" aria-hidden="true">i</span> Demo access: enter any username and password.</p>
+        </form>
+        <div class="login-links" id="login-secondary-links" data-testid="login-secondary-links">
+          <button class="secondary-link" id="link-open-account" data-testid="login-open-account" type="button">Open an Account</button>
+          <span aria-hidden="true">·</span>
+          <button class="secondary-link" id="link-security-center" data-testid="login-security-center" type="button">Security Center</button>
+        </div>
+      </div>
+      <footer class="login-footer" id="login-footer" data-testid="login-footer">
+        <span>© 2025 Horizon Digital Bank</span><span class="footer-secure"><span aria-hidden="true">▣</span> Secure connection</span>
+      </footer>
+    </section>
+  </main>
+  <div class="toast-region" id="toast-region" data-testid="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

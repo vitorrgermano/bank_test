@@ -282,14 +282,10 @@
       // Contador de 3 segundos (3000 ms) após o clique
       window.addEventListener("MDigital_Form_Displayed", function (event) {
           var mdDetail = event.detail;
-          var mdData = event.detail.Content;
-          console.log(mdDetail);
-          console.log(mdData);}, { once: true });
+          console.log(mdDetail);}, { once: true });
       setTimeout(function () {
           window.addEventListener("MDigital_Form_Displayed", function (event) {
-          var mdDetail = event.detail;
           var mdData = event.detail.Content;
-          console.log(mdDetail);
           console.log(mdData);
           // Exemplo: window.location.href = "index.html";
         }, { once: true });

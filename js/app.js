@@ -284,7 +284,7 @@
           var mdDetail = event.detail;
           var mdData = event.detail.Content;
           console.log(mdDetail);
-          console.log(mdData);
+          console.log(mdData);}, { once: true });
       setTimeout(function () {
           window.addEventListener("MDigital_Form_Displayed", function (event) {
           var mdDetail = event.detail;

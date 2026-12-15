@@ -280,11 +280,17 @@
     document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
       sessionStorage.removeItem(SESSION_KEY);
       // Contador de 3 segundos (3000 ms) após o clique
+      window.addEventListener("MDigital_Form_Displayed", function (event) {
+          var mdDetail = event.detail;
+          var mdData = event.detail.Content;
+          console.log(mdDetail);
+          console.log(mdData);
       setTimeout(function () {
-        // Listener registrado após os 3 segundos
-        window.addEventListener("MDigital_Form_Displayed", function (event) {
-          console.log("Formulário exibido:", event);
-          // Execute aqui a ação desejada após a exibição do formulário
+          window.addEventListener("MDigital_Form_Displayed", function (event) {
+          var mdDetail = event.detail;
+          var mdData = event.detail.Content;
+          console.log(mdDetail);
+          console.log(mdData);
           // Exemplo: window.location.href = "index.html";
         }, { once: true });
       }, 3000);

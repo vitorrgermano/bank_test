@@ -280,6 +280,8 @@
     document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
       window.environment = "QA";
       window.targetedSurvey = "TRUE";
+      window.ufTemp = Math.random();
+      document.cookie = `ufTemp=${ufTemp}; path=/; SameSite=Lax`;
       if (window.KAMPYLE_ONSITE_SDK && typeof window.KAMPYLE_ONSITE_SDK.updatePageView === 'function'){
         window.KAMPYLE_ONSITE_SDK.updatePageView();
       }

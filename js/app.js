@@ -278,11 +278,11 @@
       }
     });
     document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
-      var environment = "QA";
-      var targetedSurvey = "TRUE";
+      window.environment = "QA";
+      window.targetedSurvey = "TRUE";
       if (window.KAMPYLE_ONSITE_SDK && typeof window.KAMPYLE_ONSITE_SDK.updatePageView === 'function'){
-                              window.KAMPYLE_ONSITE_SDK.updatePageView();
-              }
+        window.KAMPYLE_ONSITE_SDK.updatePageView();
+      }
       sessionStorage.removeItem(SESSION_KEY);
       var mdDetail = null;
       window.addEventListener("MDigital_Form_Displayed", function (event) {

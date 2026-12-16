@@ -282,23 +282,29 @@
       var mdDetail = null;
       window.addEventListener("MDigital_Form_Displayed", function (event) {
           mdDetail = event.detail;
-          //console.log(mdDetail);}, { once: true });
+      }, { once: true });
       setTimeout(function () {
         if (mdDetail) {
-          // MDigital_Form_Displayed fired within 3 seconds and populated mdDetail
           console.log("Validated mdDetail:", mdDetail);
-          // Perform your action here
+          window.addEventListener("MDigital_Invite_Declined", function (event) {
+            window.location.href = "index.html";
+          }, { once: true });
+          window.addEventListener("MDigital_Invite_Skipped", function (event) {
+            window.location.href = "index.html";
+          }, { once: true });
+          window.addEventListener("MDigital_Form_Close_Submitted", function (event) {
+            window.location.href = "index.html";
+          }, { once: true });
+          window.addEventListener("MDigital_Form_Close_No_Submit", function (event) {
+            window.location.href = "index.html";
+          }, { once: true });
+          window.addEventListener("MDigital_Submit_Feedback", function (event) {
+            window.location.href = "index.html";
+          }, { once: true });
         } else {
-          // Event did not fire within 3 seconds (mdDetail is still null)
           window.location.href = "index.html";
         }
-          //window.addEventListener("MDigital_Form_Displayed", function (event) {
-          //var mdData = event.detail.Content;
-          //console.log(mdData);
-          // Exemplo: window.location.href = "index.html";
-        }, { once: true });
       }, 3000);
-      //window.location.href = "index.html";
     });
   }
 

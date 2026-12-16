@@ -279,14 +279,22 @@
     });
     document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
       sessionStorage.removeItem(SESSION_KEY);
-      // Contador de 3 segundos (3000 ms) após o clique
+      var mdDetail = null;
       window.addEventListener("MDigital_Form_Displayed", function (event) {
-          var mdDetail = event.detail;
-          console.log(mdDetail);}, { once: true });
+          mdDetail = event.detail;
+          //console.log(mdDetail);}, { once: true });
       setTimeout(function () {
-          window.addEventListener("MDigital_Form_Displayed", function (event) {
-          var mdData = event.detail.Content;
-          console.log(mdData);
+        if (mdDetail) {
+          // MDigital_Form_Displayed fired within 3 seconds and populated mdDetail
+          console.log("Validated mdDetail:", mdDetail);
+          // Perform your action here
+        } else {
+          // Event did not fire within 3 seconds (mdDetail is still null)
+          window.location.href = "index.html";
+        }
+          //window.addEventListener("MDigital_Form_Displayed", function (event) {
+          //var mdData = event.detail.Content;
+          //console.log(mdData);
           // Exemplo: window.location.href = "index.html";
         }, { once: true });
       }, 3000);

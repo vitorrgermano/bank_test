@@ -281,37 +281,44 @@
       window.environment = "QA";
       window.targetedSurvey = "TRUE";
       window.ufTemp = Math.random();
-      document.cookie = `ufTemp=${ufTemp}; path=/; SameSite=Lax`;
+      document.cookie = `ufTemp=${window.ufTemp}; path=/; SameSite=Lax`;
+      
+      var mdDetail = null;
+      
+      window.addEventListener("MDigital_Invite_Displayed", function (event) {
+        mdDetail = event.detail || true;
+      }, { once: true });
+      window.addEventListener("MDigital_Form_Displayed", function (event) {
+        mdDetail = event.detail || true;
+      }, { once: true });
+      window.addEventListener("MDigital_Invite_Declined", function (event) {
+        window.location.href = "index.html";
+      }, { once: true });
+      window.addEventListener("MDigital_Invite_Skipped", function (event) {
+        window.location.href = "index.html";
+      }, { once: true });
+      window.addEventListener("MDigital_Form_Close_Submitted", function (event) {
+        window.location.href = "index.html";
+      }, { once: true });
+      window.addEventListener("MDigital_Form_Close_No_Submit", function (event) {
+        window.location.href = "index.html";
+      }, { once: true });
+      window.addEventListener("MDigital_Submit_Feedback", function (event) {
+        window.location.href = "index.html";
+      }, { once: true });
+
       if (window.KAMPYLE_ONSITE_SDK && typeof window.KAMPYLE_ONSITE_SDK.updatePageView === 'function'){
         window.KAMPYLE_ONSITE_SDK.updatePageView();
       }
       sessionStorage.removeItem(SESSION_KEY);
-      var mdDetail = null;
-      window.addEventListener("MDigital_Form_Displayed", function (event) {
-        mdDetail = event.detail;
-      }, { once: true });
+
       setTimeout(function () {
         if (mdDetail) {
           console.log("Validated mdDetail:", mdDetail);
-          window.addEventListener("MDigital_Invite_Declined", function (event) {
-            window.location.href = "index.html";
-          }, { once: true });
-          window.addEventListener("MDigital_Invite_Skipped", function (event) {
-            window.location.href = "index.html";
-          }, { once: true });
-          window.addEventListener("MDigital_Form_Close_Submitted", function (event) {
-            window.location.href = "index.html";
-          }, { once: true });
-          window.addEventListener("MDigital_Form_Close_No_Submit", function (event) {
-            window.location.href = "index.html";
-          }, { once: true });
-          window.addEventListener("MDigital_Submit_Feedback", function (event) {
-            window.location.href = "index.html";
-          }, { once: true });
         } else {
           window.location.href = "index.html";
         }
-      }, 30000);
+      }, 3000);
     });
   }
 

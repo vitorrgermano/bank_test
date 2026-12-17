@@ -280,8 +280,7 @@
     document.getElementById("btn-logout-confirm")?.addEventListener("click", function () {
       window.environment = "QA";
       window.targetedSurvey = "TRUE";
-      window.uftemp = Math.random();
-      document.cookie = `uftemp=${window.uftemp}; path=/; SameSite=Lax`;
+      
       
       var mdDetail = null;
       

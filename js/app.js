@@ -283,6 +283,9 @@
       
       
       var mdDetail = null;
+      if (window.KAMPYLE_ONSITE_SDK && typeof window.KAMPYLE_ONSITE_SDK.updatePageView === 'function'){
+        window.KAMPYLE_ONSITE_SDK.updatePageView();
+      }
       
       window.addEventListener("MDigital_Invite_Displayed", function (event) {
         mdDetail = event.detail || true;
@@ -306,9 +309,7 @@
         window.location.href = "index.html";
       }, { once: true });
 
-      if (window.KAMPYLE_ONSITE_SDK && typeof window.KAMPYLE_ONSITE_SDK.updatePageView === 'function'){
-        window.KAMPYLE_ONSITE_SDK.updatePageView();
-      }
+      
       sessionStorage.removeItem(SESSION_KEY);
 
       setTimeout(function () {
